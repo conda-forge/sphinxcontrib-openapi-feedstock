@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sphinxcontrib-openapi
-  version: "0.10.0"
+  version: "0.11.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: beec8bf4ece8f28fb1b378e60914b92fed6e38009a60d915ed2cd0c023a54f6d
+  sha256: 2041cd4d890e49afc5d20a8b0234671007be9100c145575eb52984ef93927141
 
 build:
   number: 0
